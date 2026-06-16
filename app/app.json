@@ -16,8 +16,7 @@
       "adaptiveIcon": {
         "backgroundColor": "#2563EB"
       },
-      "package": "com.flightmonitor.app",
-      "useNextNotificationsApi": true
+      "package": "com.flightmonitor.app"
     },
     "plugins": [
       [
@@ -27,6 +26,12 @@
           "color": "#2563EB"
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e894cf65-31f1-43ee-a17a-f64c0d9c7aeb"
+      }
+    },
+    "owner": "y2dsss"
   }
 }
