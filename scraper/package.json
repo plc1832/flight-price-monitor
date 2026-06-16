@@ -1,0 +1,18 @@
+{
+  "name": "flight-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "crawl": "tsx index.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "expo-server-sdk": "^3.10.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
